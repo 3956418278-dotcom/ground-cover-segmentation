@@ -1,0 +1,141 @@
+{
+  "hardware": {
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "gpu_count": 2,
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ],
+    "disk_working_gb": 19.5,
+    "disk_tmp_gb": 2513.04,
+    "cpu_count": 4
+  },
+  "manifest_summary": {
+    "n_raw": 38528,
+    "n_valid": 7418,
+    "n_unique_train": 7007,
+    "n_train": 7007,
+    "n_val": 411,
+    "train_by_dataset": {
+      "isprs": 324,
+      "landcoverai": 753,
+      "loveda": 2912,
+      "openearthmap": 3018
+    },
+    "val_by_dataset": {
+      "landcoverai": 47,
+      "loveda": 206,
+      "openearthmap": 140,
+      "isprs": 18
+    },
+    "train_pixel_frac": [
+      0.6424967715120974,
+      0.12579341265040478,
+      0.05872738628643204,
+      0.17298242955106577
+    ],
+    "train_has_buildings": 4436,
+    "train_has_water": 2505,
+    "train_has_trees": 5373,
+    "train_dom_sim_mean": 0.5731,
+    "shard_dir": "/tmp/gc_shards",
+    "num_shards": 4,
+    "total_shard_mb": 864.58,
+    "purity_audit": {
+      "parents_checked": 2438,
+      "parents_pure": 2438,
+      "parents_quarantined": 0
+    },
+    "shard_build_sec": 207.81
+  },
+  "anti_leakage": {
+    "target_hashes": 1046,
+    "checked_train_tiles": 3504,
+    "exact_dhash_hits": 0
+  },
+  "triton_parity": {
+    "has_triton": true,
+    "color_norm_fp16_max_diff": 0.0,
+    "fp32_fwd_diff": 1.1920928955078125e-07,
+    "fp32_grad_max_diff": 8.185452315956354e-12,
+    "fp16_fwd_diff": 8.344650268554688e-07
+  },
+  "model_smoke": {
+    "convnext_base": {
+      "out_shape": [
+        2,
+        4,
+        512,
+        512
+      ],
+      "params_m": 98.1,
+      "trainable_params_m": 98.1
+    },
+    "dinov2_base_dpt": {
+      "out_shape": [
+        2,
+        4,
+        518,
+        518
+      ],
+      "params_m": 92.52,
+      "trainable_params_m": 62.66
+    },
+    "swin_base": {
+      "out_shape": [
+        2,
+        4,
+        512,
+        512
+      ],
+      "params_m": 97.41,
+      "trainable_params_m": 97.41
+    }
+  },
+  "profiler_benchmark": {
+    "triton_compile_info": {
+      "has_triton": true,
+      "u8_to_fp16_norm_color": {
+        "n_regs": null,
+        "n_spills": null
+      },
+      "ce_dice_fwd": {
+        "n_regs": 128,
+        "n_spills": 0
+      },
+      "ce_dice_bwd": {
+        "n_regs": 127,
+        "n_spills": 0
+      },
+      "argmax_cm": {
+        "n_regs": 71,
+        "n_spills": 0
+      }
+    },
+    "eager_pytorch_baseline": {
+      "batch_size_per_gpu": 8,
+      "steps": 24,
+      "wall_ms_per_step": 1137.87,
+      "cuda_compute_ms_per_step": 935.76,
+      "h2d_memcpy_ms_per_step": 8.95,
+      "host_idle_gap_ms_per_step": 193.15,
+      "host_idle_pct": 16.97,
+      "images_per_sec_1gpu": 7.03,
+      "est_images_per_sec_2gpu_ddp": 13.22,
+      "peak_vram_mb": 10118.9
+    },
+    "neon_fused_triton_gpu_pipeline": {
+      "batch_size_per_gpu": 8,
+      "steps": 24,
+      "wall_ms_per_step": 942.11,
+      "cuda_compute_ms_per_step": 840.87,
+      "h2d_memcpy_ms_per_step": 0.78,
+      "host_idle_gap_ms_per_step": 100.46,
+      "host_idle_pct": 10.66,
+      "images_per_sec_1gpu": 8.49,
+      "est_images_per_sec_2gpu_ddp": 15.96,
+      "peak_vram_mb": 10077.1
+    }
+  }
+}

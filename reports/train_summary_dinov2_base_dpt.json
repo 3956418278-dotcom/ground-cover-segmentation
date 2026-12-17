@@ -1,0 +1,115 @@
+{
+  "arch": "dinov2_base_dpt",
+  "img_size": 518,
+  "n_train": 35924,
+  "n_val": 2137,
+  "n_clean_oof_val": 1069,
+  "best_ckpt": "/kaggle/working/best_dinov2_base_dpt.pt",
+  "ema_clean_val": {
+    "mean_dice": 0.9185932874679565,
+    "per_class_dice": [
+      0.9399174451828003,
+      0.8887481689453125,
+      0.8813381791114807,
+      0.9643692970275879
+    ],
+    "confusion_matrix": [
+      [
+        116266844,
+        2885981,
+        689779,
+        6686271
+      ],
+      [
+        1352308,
+        17277795,
+        1149,
+        31355
+      ],
+      [
+        258870,
+        3221,
+        3763607,
+        35674
+      ],
+      [
+        2991094,
+        51593,
+        24758,
+        132902432
+      ]
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "stage": 1,
+      "train_loss": 0.3971,
+      "val_mean_dice": 0.87648,
+      "val_per_class_dice": [
+        0.91701,
+        0.81696,
+        0.84146,
+        0.9305
+      ],
+      "epoch_train_sec": 1982.3,
+      "imgs_per_sec": 18.1
+    },
+    {
+      "epoch": 2,
+      "stage": 1,
+      "train_loss": 0.2561,
+      "val_mean_dice": 0.8838,
+      "val_per_class_dice": [
+        0.92112,
+        0.82958,
+        0.84873,
+        0.93579
+      ],
+      "epoch_train_sec": 1969.0,
+      "imgs_per_sec": 18.2
+    },
+    {
+      "epoch": 3,
+      "stage": 1,
+      "train_loss": 0.2271,
+      "val_mean_dice": 0.89729,
+      "val_per_class_dice": [
+        0.93018,
+        0.84568,
+        0.87601,
+        0.93727
+      ],
+      "epoch_train_sec": 1969.2,
+      "imgs_per_sec": 18.2
+    },
+    {
+      "epoch": 4,
+      "stage": 2,
+      "train_loss": 0.2137,
+      "val_mean_dice": 0.90368,
+      "val_per_class_dice": [
+        0.93369,
+        0.85366,
+        0.88951,
+        0.93784
+      ],
+      "epoch_train_sec": 2024.8,
+      "imgs_per_sec": 17.7
+    },
+    {
+      "epoch": 5,
+      "stage": 2,
+      "train_loss": 0.2067,
+      "val_mean_dice": 0.90554,
+      "val_per_class_dice": [
+        0.93463,
+        0.85541,
+        0.8937,
+        0.93843
+      ],
+      "epoch_train_sec": 2027.4,
+      "imgs_per_sec": 17.7
+    }
+  ]
+}

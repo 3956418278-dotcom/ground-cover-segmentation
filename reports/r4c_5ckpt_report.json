@@ -1,0 +1,112 @@
+{
+  "submissions": [
+    {
+      "csv": "sub_r4c_peak_t34_rarerec.csv",
+      "multipliers": [
+        1.0,
+        0.92,
+        0.78,
+        0.34
+      ],
+      "min_area_base512": [
+        8,
+        14
+      ],
+      "water_gate": 0.11,
+      "bldg_gate": 0.08,
+      "pixel_fractions": [
+        0.574867,
+        0.001743,
+        0.002757,
+        0.420632
+      ],
+      "images_with_class": [
+        942,
+        95,
+        31,
+        923
+      ]
+    },
+    {
+      "csv": "sub_r4c_peak_t26_rarerec.csv",
+      "multipliers": [
+        1.0,
+        1.05,
+        0.88,
+        0.26
+      ],
+      "min_area_base512": [
+        8,
+        14
+      ],
+      "water_gate": 0.12,
+      "bldg_gate": 0.09,
+      "pixel_fractions": [
+        0.586903,
+        0.001767,
+        0.002765,
+        0.408565
+      ],
+      "images_with_class": [
+        943,
+        96,
+        31,
+        921
+      ]
+    },
+    {
+      "csv": "sub_r4c_peak_t30_balanced.csv",
+      "multipliers": [
+        1.0,
+        0.78,
+        0.56,
+        0.3
+      ],
+      "min_area_base512": [
+        12,
+        22
+      ],
+      "water_gate": 0.11,
+      "bldg_gate": 0.08,
+      "pixel_fractions": [
+        0.580479,
+        0.001717,
+        0.00274,
+        0.415064
+      ],
+      "images_with_class": [
+        942,
+        93,
+        29,
+        922
+      ]
+    },
+    {
+      "csv": "sub_r4c_peak_t20_tight.csv",
+      "multipliers": [
+        1.0,
+        0.72,
+        0.52,
+        0.2
+      ],
+      "min_area_base512": [
+        12,
+        22
+      ],
+      "water_gate": 0.11,
+      "bldg_gate": 0.08,
+      "pixel_fractions": [
+        0.599302,
+        0.001709,
+        0.002738,
+        0.396251
+      ],
+      "images_with_class": [
+        943,
+        92,
+        28,
+        917
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.so
+.env
+*.pt
+*.pth
+*.bin
+*.npz
+*.log
+kaggle.json
+credentials.json
+checkpoints/
+gc_shards/
+outputs/

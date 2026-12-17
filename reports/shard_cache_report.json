@@ -1,0 +1,46 @@
+{
+  "manifest_summary": {
+    "n_raw": 38528,
+    "n_valid": 38061,
+    "n_unique_train": 35924,
+    "n_train": 35924,
+    "n_val": 2137,
+    "train_by_dataset": {
+      "isprs": 324,
+      "landcoverai": 10062,
+      "loveda": 15377,
+      "openearthmap": 10161
+    },
+    "val_by_dataset": {
+      "landcoverai": 612,
+      "loveda": 1068,
+      "openearthmap": 439,
+      "isprs": 18
+    },
+    "train_pixel_frac": [
+      0.6395796165401438,
+      0.09796077072400954,
+      0.06475160593072027,
+      0.19770800680512635
+    ],
+    "train_has_buildings": 18569,
+    "train_has_water": 12851,
+    "train_has_trees": 25656,
+    "train_dom_sim_mean": 0.5925,
+    "shard_dir": "/kaggle/working/gc_shards",
+    "num_shards": 4,
+    "total_shard_mb": 4164.07,
+    "purity_audit": {
+      "parents_checked": 17590,
+      "parents_pure": 17590,
+      "parents_quarantined": 0
+    },
+    "shard_build_sec": 1146.29,
+    "free_working_gb_after": 15.41
+  },
+  "anti_leakage": {
+    "target_hashes": 1046,
+    "checked_train_tiles": 3266,
+    "exact_dhash_hits": 0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "system": {
+    "torch": "2.14.1+cu126",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "usable_vram_mib": 7857.1,
+    "free_vram_before_mib": 7746.8,
+    "sm_count": 24,
+    "bf16_supported": true
+  },
+  "has_triton": true,
+  "neon_triton_pipeline": {
+    "convnext_base": {
+      "batch_size": 4,
+      "grad_accum": 4,
+      "precision": "BF16_AMP_TF32_Triton",
+      "imgs_per_sec_stage1": 14.42,
+      "imgs_per_sec_stage2": 14.05,
+      "peak_vram_mib": 7392.5,
+      "est_5ep_35924_tiles_minutes": 219.3
+    },
+    "dinov2_base_dpt": {
+      "batch_size": 4,
+      "grad_accum": 4,
+      "precision": "BF16_AMP_TF32_Triton",
+      "imgs_per_sec_stage1": 16.28,
+      "imgs_per_sec_stage2": 15.8,
+      "peak_vram_mib": 4742.4,
+      "est_5ep_35924_tiles_minutes": 194.5
+    },
+    "swin_base": {
+      "batch_size": 4,
+      "grad_accum": 4,
+      "precision": "BF16_AMP_TF32_Triton",
+      "imgs_per_sec_stage1": 17.58,
+      "imgs_per_sec_stage2": 16.98,
+      "peak_vram_mib": 5547.3,
+      "est_5ep_35924_tiles_minutes": 180.5
+    }
+  }
+}
